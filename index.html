@@ -1,0 +1,281 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beauty Salon & Spa</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-[#faf9f6] min-h-screen text-stone-800 antialiased font-sans">
+
+    <header class="sticky top-0 z-50 w-full">
+        <nav id="desktop-nav"
+            class="bg-white/80 w-full py-4 px-4 md:px-8 flex justify-between items-center shadow-xs backdrop-blur-md border-b border-stone-200/30">
+            <div class="font-bold text-lg md:text-xl tracking-widest text-amber-900">AURA WELLNESS</div>
+
+            <ul class="flex gap-4 md:gap-8 font-semibold items-center text-xs md:text-sm uppercase tracking-wider text-stone-600">
+                <li class="hidden sm:block"><a href="#" class="hover:text-amber-700 transition duration-300">Services</a></li>
+                <li class="hidden sm:block"><a href="#" class="hover:text-amber-700 transition duration-300">Ritual</a></li>
+                <li>
+                    <a href="#"
+                        class="rounded-full bg-stone-900 text-white hover:bg-amber-900 px-4 py-2 md:px-6 md:py-2.5 transition duration-300 text-[10px] md:text-xs font-bold shadow-md hover:shadow-lg">
+                        Book Appointment
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero-section"
+            class="m-4 md:m-8 p-6 md:p-16 rounded-3xl bg-white/35 backdrop-blur-lg border border-white/20 min-h-[70vh] md:min-h-[80vh] flex flex-col justify-center items-center text-center">
+            <span class="text-[10px] md:text-xs font-bold tracking-widest text-amber-800 uppercase mb-3">Premium Spa Experience</span>
+            <h1 class="text-3xl md:text-5xl font-serif text-stone-900 mb-4 leading-tight">Welcome to Paradise</h1>
+            <p class="text-stone-700 text-sm md:text-lg mb-8 max-w-lg leading-relaxed font-light">
+                Relax your mind, body, and soul in our natural stone hot springs and modern wellness rituals.
+                Crafted beautifully for total rejuvenation.
+            </p>
+            <div>
+                <a href="#"
+                    class="inline-block rounded-full bg-amber-900 text-white hover:bg-stone-950 px-6 py-3 md:px-8 md:py-3.5 transition duration-300 text-xs md:text-sm font-medium shadow-md">
+                    Explore Treatments
+                </a>
+            </div>
+        </section>
+
+        <!-- Philosophy Section -->
+        <section class="bg-[#faf9f6] px-4 py-16 text-center md:px-12 lg:py-24">
+            <div class="mx-auto max-w-3xl">
+                <h2 class="font-serif text-2xl md:text-4xl lg:text-5xl text-[#2b2b2b] tracking-wide">
+                    The Philosophy of Touch
+                </h2>
+                <div class="mx-auto my-6 h-[1px] w-20 bg-[#d4cfc7]"></div>
+                <p class="font-sans text-sm md:text-base leading-relaxed text-[#5a5a5a] md:leading-loose tracking-normal">
+                    At Aura, we believe that wellness is not a destination, but a rhythmic return to oneself.
+                    Our rituals are more than treatments; they are choreographed experiences that honor the
+                    ancient wisdom of the body while utilizing modern sensory science. We invite you to surrender
+                    to the silence and rediscover the tactile beauty of existence.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Experience Showcase Section -->
+    <section class="max-w-7xl mx-auto px-4 md:px-6 py-12 space-y-20 md:space-y-40">
+        
+        <!-- Ritual 1 -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 items-stretch gap-6 lg:gap-0 rounded-2xl overflow-hidden">
+            <div class="bg-[#faf6f0] p-6 md:p-12 flex flex-col justify-between order-2 lg:order-1">
+                <div>
+                    <span class="text-[10px] md:text-xs font-bold tracking-widest text-amber-800 uppercase block mb-3">
+                        Signature Experience
+                    </span>
+                    <h2 class="font-serif text-2xl md:text-4xl text-stone-900 mb-4 md:mb-6 tracking-wide">
+                        The Sound Bath Facial
+                    </h2>
+                    <p class="text-stone-600 text-sm md:text-base leading-relaxed mb-6 md:mb-8 font-light">
+                        A dual-sensory immersion that pairs high-performance organic skincare with
+                        vibrational healing. As customized botanical serums repair the dermal layer,
+                        resonant frequencies from crystal singing bowls harmonize the nervous system.
+                    </p>
+                    <div class="mb-8">
+                        <h4 class="text-[10px] md:text-xs font-bold uppercase tracking-wider text-stone-500 mb-3">The Ritual</h4>
+                        <ul class="space-y-2 text-stone-700 text-sm italic font-light">
+                            <li class="flex items-start"><span class="mr-2">—</span> Botanical cleansing with frankincense & myrrh</li>
+                            <li class="flex items-start"><span class="mr-2">—</span> Quartz crystal vibrational acupressure</li>
+                            <li class="flex items-start"><span class="mr-2">—</span> Resonant sound frequency immersion</li>
+                        </ul>
+                    </div>
+                </div>
+                <div>
+                    <div class="grid grid-cols-3 gap-2 border-t border-stone-200/60 pt-6 text-center text-[9px] md:text-[11px] uppercase tracking-wider font-bold text-stone-800 mb-6">
+                        <div class="flex flex-col items-center gap-1">
+                            <svg class="w-4 h-4 md:w-5 md:h-5 text-stone-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m12.728 0l-.707-.707M6.343 6.343l-.707-.707M14 12a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                            <span>Scent: Cedar</span>
+                        </div>
+                        <div class="flex flex-col items-center gap-1">
+                            <svg class="w-4 h-4 md:w-5 md:h-5 text-stone-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 19V6l12-3v13M9 10l12-3M9 14H4a2 2 0 00-2 2v3a2 2 0 002 2h5v-7z"></path></svg>
+                            <span>Sound: 432Hz</span>
+                        </div>
+                        <div class="flex flex-col items-center gap-1">
+                            <svg class="w-4 h-4 md:w-5 md:h-5 text-stone-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 10h18M3 14h18m-9-8v12"></path></svg>
+                            <span>Feel: Weightless</span>
+                        </div>
+                    </div>
+                    <a href="#" class="inline-block text-[10px] md:text-xs uppercase tracking-widest font-bold text-stone-900 border-b border-stone-900 pb-1 hover:text-amber-800 hover:border-amber-800 transition duration-300">
+                        Reserve this ritual
+                    </a>
+                </div>
+            </div>
+            <div class="w-full h-64 sm:h-96 lg:h-auto order-1 lg:order-2">
+                <img src="assets/Gemini_Generated_Image_ag5oqkag5oqkag5o.png" class="w-full h-full object-cover">
+            </div>
+        </div>
+
+        <!-- Ritual 2 -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 items-stretch gap-6 lg:gap-0 rounded-2xl overflow-hidden">
+            <div class="w-full h-64 sm:h-96 lg:h-auto">
+                <img src="assets/Gemini_Generated_Image_1fqxjh1fqxjh1fqx.png" class="w-full h-full object-cover">
+            </div>
+            <div class="bg-[#faf6f0] p-6 md:p-12 flex flex-col justify-between">
+                <div>
+                    <span class="text-[10px] md:text-xs font-bold tracking-widest text-amber-800 uppercase block mb-3">
+                        GROUNDING PRACTICE
+                    </span>
+                    <h2 class="font-serif text-2xl md:text-4xl text-stone-900 mb-4 md:mb-6 tracking-wide">
+                        Ancient Stone Bodywork
+                    </h2>
+                    <p class="text-stone-600 text-sm md:text-base leading-relaxed mb-6 md:mb-8 font-light">
+                        A rhythmic massage utilizing heated volcanic stones and chilled marble to awaken the body's
+                        vascular system. This ritual is designed to release deep-seated muscular tension and reconnect
+                        the spirit with the Earth's grounding energy.
+                    </p>
+                    <div class="mb-8">
+                        <h4 class="text-[10px] md:text-xs font-bold uppercase tracking-wider text-stone-500 mb-3">The Ritual</h4>
+                        <ul class="space-y-2 text-stone-700 text-sm italic font-light">
+                            <li class="flex items-start"><span class="mr-2">—</span> Thermotherapy stone placement</li>
+                            <li class="flex items-start"><span class="mr-2">—</span> Slow-stroke rhythmic oil massage</li>
+                            <li class="flex items-start"><span class="mr-2">—</span> Joint mobility and tension release</li>
+                        </ul>
+                    </div>
+                </div>
+                <div>
+                    <div class="grid grid-cols-3 gap-2 border-t border-stone-200/60 pt-6 text-center text-[9px] md:text-[11px] uppercase tracking-wider font-bold text-stone-800 mb-6">
+                        <div class="flex flex-col items-center gap-1">
+                            <svg class="w-4 h-4 md:w-5 md:h-5 text-stone-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m12.728 0l-.707-.707M6.343 6.343l-.707-.707M14 12a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                            <span>Scent: Sandalwood</span>
+                        </div>
+                        <div class="flex flex-col items-center gap-1">
+                            <svg class="w-4 h-4 md:w-5 md:h-5 text-stone-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 19V6l12-3v13M9 10l12-3M9 14H4a2 2 0 00-2 2v3a2 2 0 002 2h5v-7z"></path></svg>
+                            <span>Sound: RAIN</span>
+                        </div>
+                        <div class="flex flex-col items-center gap-1">
+                            <svg class="w-4 h-4 md:w-5 md:h-5 text-stone-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 10h18M3 14h18m-9-8v12"></path></svg>
+                            <span>Feel: Radiance</span>
+                        </div>
+                    </div>
+                    <a href="#" class="inline-block text-[10px] md:text-xs uppercase tracking-widest font-bold text-stone-900 border-b border-stone-900 pb-1 hover:text-amber-800 hover:border-amber-800 transition duration-300">
+                        Explore availability
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Ritual 3 -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 items-stretch gap-6 lg:gap-0 rounded-2xl overflow-hidden">
+            <div class="bg-[#faf6f0] p-6 md:p-12 flex flex-col justify-between order-2 lg:order-1">
+                <div>
+                    <span class="text-[10px] md:text-xs font-bold tracking-widest text-amber-800 uppercase block mb-3">
+                        Spiritual Clarity
+                    </span>
+                    <h2 class="font-serif text-2xl md:text-4xl text-stone-900 mb-4 md:mb-6 tracking-wide">
+                        The Serenity Soak
+                    </h2>
+                    <p class="text-stone-600 text-sm md:text-base leading-relaxed mb-6 md:mb-8 font-light">
+                        Surrender to a private hydrotherapy experience in our stone soaking tubs. Infused with magnesium
+                        salts, seasonal florals, and essential oils, this ritual quietens the mind and softens the body
+                        through the ancient power of water.
+                    </p>
+                    <div class="mb-8">
+                        <h4 class="text-[10px] md:text-xs font-bold uppercase tracking-wider text-stone-500 mb-3">The Ritual</h4>
+                        <ul class="space-y-2 text-stone-700 text-sm italic font-light">
+                            <li class="flex items-start"><span class="mr-2">—</span> Custom salt and flower infusion</li>
+                            <li class="flex items-start"><span class="mr-2">—</span> Breathwork guidance in-water</li>
+                            <li class="flex items-start"><span class="mr-2">—</span> Silent reflection with herbal tea</li>
+                        </ul>
+                    </div>
+                </div>
+                <div>
+                    <div class="grid grid-cols-3 gap-2 border-t border-stone-200/60 pt-6 text-center text-[9px] md:text-[11px] uppercase tracking-wider font-bold text-stone-800 mb-6">
+                        <div class="flex flex-col items-center gap-1">
+                            <svg class="w-4 h-4 md:w-5 md:h-5 text-stone-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m12.728 0l-.707-.707M6.343 6.343l-.707-.707M14 12a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                            <span>Scent: Jasmine</span>
+                        </div>
+                        <div class="flex flex-col items-center gap-1">
+                            <svg class="w-4 h-4 md:w-5 md:h-5 text-stone-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 19V6l12-3v13M9 10l12-3M9 14H4a2 2 0 00-2 2v3a2 2 0 002 2h5v-7z"></path></svg>
+                            <span>Sound: Silence</span>
+                        </div>
+                        <div class="flex flex-col items-center gap-1">
+                            <svg class="w-4 h-4 md:w-5 md:h-5 text-stone-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 10h18M3 14h18m-9-8v12"></path></svg>
+                            <span>Feel: Buoyant</span>
+                        </div>
+                    </div>
+                    <a href="#" class="inline-block text-[10px] md:text-xs uppercase tracking-widest font-bold text-stone-900 border-b border-stone-900 pb-1 hover:text-amber-800 hover:border-amber-800 transition duration-300">
+                        Reserve this ritual
+                    </a>
+                </div>
+            </div>
+            <div class="w-full h-64 sm:h-96 lg:h-auto order-1 lg:order-2">
+                <img src="assets/Gemini_Generated_Image_np805nnp805nnp80.png" class="w-full h-full object-cover">
+            </div>
+        </div>
+
+        <!-- Info & Preparation Split -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start pt-12">
+            <div class="bg-[#faf6f0] p-6 md:p-12 space-y-8 rounded-xl">
+                <h3 class="font-serif text-2xl md:text-3xl text-stone-900 tracking-wide">
+                    WHAT TO EXPECT?
+                </h3>
+                <div class="space-y-2">
+                    <h4 class="font-bold text-sm text-amber-900">1... THE TRANSITION</h4>
+                    <p class="text-sm text-stone-600 leading-relaxed">Upon arrival, you will be invited to leave your digital devices in a secure locker, marking your transition from the outside world to our sanctuary.</p>
+                </div>
+                <div class="space-y-2">
+                    <h4 class="font-bold text-sm text-amber-900">2... THE CONSULTATION</h4>
+                    <p class="text-sm text-stone-600 leading-relaxed">Your therapist will guide you through a brief sensory profile to select the specific scent and soundscape that resonates with your current state of being.</p>
+                </div>
+                <div class="space-y-2">
+                    <h4 class="font-bold text-sm text-amber-900">3... THE AFTERGLOW</h4>
+                    <p class="text-sm text-stone-600 leading-relaxed">Following your ritual, enjoy 20 minutes in our reflection lounge with a curated herbal infusion designed to support the detoxification process.</p>
+                </div>
+            </div>
+
+            <div class="space-y-6 px-2 md:px-6">
+                <h3 class="font-serif text-2xl md:text-3xl text-stone-900 tracking-wide">
+                    Preparation Checklist
+                </h3>
+                <div class="space-y-4 text-sm text-stone-600 leading-relaxed">
+                    <p>— Arrive 15 minutes early to allow for the decompression process.</p>
+                    <p>— Hydrate well in the 24 hours leading up to your stone or sound ritual.</p>
+                    <p>— Avoid heavy meals at least two hours before your scheduled treatment.</p>
+                    <p>— Wear loose, comfortable clothing for the reflection period.</p>
+                    <p>— Come with an open heart and a willingness to be still.</p>
+                </div>
+                <div class="pt-4">
+                    <button class="w-full sm:w-auto rounded-full bg-stone-900 text-white hover:bg-amber-900 px-8 py-3.5 transition duration-300 text-sm font-semibold shadow-md hover:shadow-lg tracking-wider">
+                        BEGIN YOUR JOURNEY
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="grid grid-cols-1 sm:grid-cols-3 gap-8 border-t border-stone-200 pt-12 pb-6 text-sm">
+            <div class="space-y-3">
+                <h5 class="font-serif text-lg text-amber-900">Aura Wellness</h5>
+                <p class="text-stone-600 max-w-xs leading-relaxed">
+                    A sanctuary for the modern soul, cultivating peace through intentional design and expert care.
+                </p>
+            </div>
+            <div class="space-y-2">
+                <h5 class="font-bold uppercase tracking-wider text-xs text-stone-500">Discover</h5>
+                <p><a href="#" class="text-stone-600 hover:text-amber-800">Rituals</a></p>
+                <p><a href="#" class="text-stone-600 hover:text-amber-800">Practitioners</a></p>
+                <p><a href="#" class="text-stone-600 hover:text-amber-800">Philosophy</a></p>
+            </div>
+            <div class="space-y-2">
+                <h5 class="font-bold uppercase tracking-wider text-xs text-stone-500">Location</h5>
+                <p class="text-stone-600">108 Serenity Lane</p>
+                <p class="text-stone-600">Coastal Haven, CA 90210</p>
+                <p class="text-stone-700 font-medium">(555) 001-2024</p>
+            </div>
+        </footer>
+    </section>
+
+</body>
+</html>
